@@ -32,3 +32,5 @@ imageLoader.get("http://i.imgur.com/CKsV3ic.jpg",500,500,new TwistImageLoader.Im
             }
         },0);
 ```
+
+Images are cached on the disk in their raw byte format and also a scaled copy is cached in memeory. To change the location/size of the cache override the methods in TwistVolleyApplication. The memory cache size can be changed as well. By default it is 1/8 of the apps memory.
