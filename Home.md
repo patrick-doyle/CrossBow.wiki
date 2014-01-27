@@ -4,4 +4,4 @@ The new TwistImageLoader supports disk caching of raw image data and LRU caching
 
 A new TwistNetWorkImageview class adds to the concept of the NetworkImageView and adds new features such as built in animation support for when the image loads, custom loading state views and a bunch more.
 
-[Basic Usage](https://github.com/TwistedEquations/twistvolley/wiki/Twist-Volley#wiki-an-extension-to-the-android-volley-library)
+[Basic Usage](https://github.com/TwistedEquations/twistvolley/wiki/Usage#wiki-basic-usage-requestqueue)
